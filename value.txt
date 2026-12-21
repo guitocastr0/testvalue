@@ -1,4 +1,4 @@
-value=944.16
+value=944
 tx=2026-12-21|18:39|Pagamento Renegociação ITAU|-3683.84|ITAÚ UNIBANCO S.A.
 tx=2026-12-20|15:04|Pix enviado|-1060.00|Jose Francisco Coelho
 tx=2026-12-07|19:11|Pix enviado|-600.00|Guilherme de Castro Coelho
